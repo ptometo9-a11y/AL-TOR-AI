@@ -1,0 +1,1 @@
+ALTOR Android demo. Open in Android Studio, sync Gradle, then Build > Build APK(s). Requires Android SDK 35 and compatible JDK. APK not built or tested here. AI backend not included. Uzbek TTS and recognition depend on installed device services. Only install builds you trust.
